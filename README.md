@@ -1,3 +1,29 @@
+# Aplikasi Kasir Berbasis CodeIgniter 4
+
+**Identitas Mahasiswa**
+- **Nama:** Mutiara Althia Aprilia Laiskodat
+- **NPM:** 202515017
+- **Program Studi:** Sistem Informasi
+- **Repository:** `mutiarra116-droid/kasir-CI4`
+
+## Ringkasan Aplikasi
+Aplikasi kasir berbasis web yang dibangun menggunakan CodeIgniter 4 (MVC) dan MariaDB/MySQLi (`db_kasir`), mencakup:
+- Autentikasi & pembatasan akses (`Auth`, `AuthFilter`, `AdminFilter`)
+- Manajemen produk (CRUD, upload foto ke `public/uploads/produk/`, pencarian, pagination)
+- Transaksi penjualan dengan perhitungan otomatis dan sinkronisasi stok (+/-)
+
+## Panduan Instalasi & Menjalankan Lokal
+1. Masuk ke folder proyek (`C:\xampp\htdocs\mutiara15017`).
+2. Jalankan `composer install`.
+3. Salin `env` menjadi `.env`, lalu sesuaikan `baseURL` dan koneksi database:
+   - Database: `db_kasir`
+   - Driver: `MySQLi`
+   - Pastikan ekstensi `mysqli` aktif dan MariaDB/MySQL berjalan.
+4. Jalankan migrasi: `php spark migrate`.
+5. Jalankan server: `php spark serve` (akses di `http://localhost:8080`).
+
+---
+
 # CodeIgniter 4 Application Starter
 
 ## What is CodeIgniter?
@@ -34,7 +60,8 @@ and any database settings.
 for better security and separation of components.
 
 This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
+not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to
+point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
 framework are exposed.
 
 **Please** read the user guide for a better explanation of how CI4 works!
